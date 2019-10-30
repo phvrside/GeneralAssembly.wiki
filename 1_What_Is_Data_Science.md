@@ -48,4 +48,23 @@ First off, it’s important to understand the skills involved. Data scientists c
 Different data science roles require different skill sets. For instance, skills used by researchers aren’t the same as those used by developers.
 
 The skills that General Assembly Immersive students learn align most closely with those used by data scientists on the job. Students gain knowledge to apply to a wide range of roles and projects, focusing on the foundations of stats, programming, and machine learning.
+
 ![1-3_ds-alternate-graphic-3](https://github.com/DougH-code/GeneralAssembly/blob/master/general_assembly/1-3_ds-alternate-graphic-3.png?raw=true)
+
+## How Do Data Scientists Solve Problems?
+Most data scientists apply a version of the scientific method to analyze an issue. At General Assembly, we call this the Data Science Workflow, and we’ve broken it down into a series of steps.
+
+1. Frame: Develop a hypothesis-driven approach to your analysis.
+1. Prepare: Select, import, explore, and clean your data.
+1. Analyze: Structure, visualize, and complete your analysis.
+1. Interpret: Create recommendations and business decisions from your data.
+1. Communicate: Present insights from your data to different audiences.
+
+![1-4_Revised-Data-Framework-White-BG.png](https://github.com/DougH-code/GeneralAssembly/blob/master/general_assembly/1-4_Revised-Data-Framework-White-BG.png?raw=true)
+
+## Reliable and Reproducible
+Our problem-solving framework helps produce results that are reliable (so findings are more accurate) and reproducible (so that others can follow the same steps and achieve the same results).
+
+Note that, depending on the problem you’re trying to solve, the Data Science Workflow will not always be linear. You may have to repeat some steps before drawing any conclusions!
+
+We’ll explore these steps through an example project in the following slides.
