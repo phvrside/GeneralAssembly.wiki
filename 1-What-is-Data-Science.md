@@ -1,4 +1,4 @@
-# 1 - What is Data Science
+# What is Data Science
 
 ## Living in a Data Science World
 Have you ever had a shopping website suggest a product to you? What about a credit card put on hold because of fraud detection? How many times a day do you do a Google search?
